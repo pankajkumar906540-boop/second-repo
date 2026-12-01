@@ -1,90 +1,65 @@
 a = 10
-b = 2
-# c=a+b
+b = 5
 
-#operators :- It is udsed to perform some oprations between two operandes(variables)
-#Types OF operators:
-#1. Arithmetic operators +,-,*,/,%,**
-#2. Comparison operators
-#3. Logical operators
-#4. Assignment operators
-#5. Identity operators
-#6. Membership operators
-#7. Bitwise operators
+# 1. Arithmetic Operators
+print("Arithmetic Operators")
+print(a + b)
+print(a - b)
+print(a * b)
+print(a / b)
+print(a % b)
+print(a // b)
+print(a ** b)
 
-#1 Arithmetic operators
+# 2. Relational Operators
+print("\nRelational Operators")
+print(a > b)
+print(a < b)
+print(a == b)
+print(a != b)
+print(a >= b)
+print(a <= b)
 
-# Type
-# Addition + (sum)
-# subtraction - (Minu)
-# multiplication * 
-# Division /
-# Modules % (Reminder)
-# Exponantion ** (Power)
-# Floore Division // 
+# 3. Logical Operators
+print("\nLogical Operators")
+print(a > b and b > 0)
+print(a > b or b < 0)
+print(not(a > b))
 
-# print(a+b)
-# print(c)
-# print(a*b)
-# print(a/b)
-# print(a-b)
-# print(a//b)
-# print(a%b)
-# print(a**b)
+# 4. Assignment Operators
+print("\nAssignment Operators")
+c = 10
+c += 5
+print(c)
+c -= 2
+print(c)
+c *= 2
+print(c)
+c /= 2
+print(c)
+
+# 5. Bitwise Operators
+print("\nBitwise Operators")
+print(a & b)
+print(a | b)
+print(a ^ b)
+print(~a)
+print(a << 1)
+print(a >> 1)
+
+# 6. Membership Operators
+print("\nMembership Operators")
+x = [1, 2, 3, 4, 5]
+print(2 in x)
+print(6 not in x)
+
+# 7. Identity Operators
+print("\nIdentity Operators")
+x = [1, 2, 3]
+y = x
+print(x is y)
+print(x is not y)
 
 
 
-#Assigment Opperatior 
-# +=,-=,/=,%=,*=.//=,**=
-# It Assign the value after performing the opration 
-
-
-# a = 20
-# b = 30 
-# b+=a #b=50
-# a*=b #20*50 1000
-# a/=b #1000 / 50
-
-# a = a+b
-# print(a)
-# print(b)
-
-
-# why we use Arthmetic operatior rather then assigment operator 
-# Code length 
-# it takes less time (Time complexity)
-
-
-# Types Of The Data 
-# Intiger (NUmerical VAlues) 1,2,3..... Int
-# float Value (2.3,4.5,4,9 ....) Decimal Values 
-# String VAlues (A to z) alphabet,character (str)
-# Boolien (True or False) Bool
-
-# logical Operatior 
-
-# and
-# when both are true it will give true 
-# when both are false it will give False
-
-# or
-# when both are false it will give False otherwise it will give true
-
-# Not
-# it cahnges the Output
-
-#  it gives us Boolien Value 
-
-# a = True
-# b = False
-
-# print(a or b)
-# print(not b)
-
-# print(a and b)
-# print(not(a or b))
-# print(not(a and b))
-
-print("hello world")
-print(10+20)
 
